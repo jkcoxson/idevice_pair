@@ -31,6 +31,7 @@ const REMOTE: &[KnownApp] = &[
     ("SideStore", ALT),
     ("StikDebug (Sideloaded)", PLIST),
     ("StosDebug", PLIST),
+    ("JESSI", PLIST),
 ];
 
 pub fn path(kind: PairingKind, name: &str) -> Option<&'static str> {
